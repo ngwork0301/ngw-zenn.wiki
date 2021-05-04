@@ -7,3 +7,5 @@ $ npx zenn preview
 ``` Bash
 $ npm install zenn-cli@latest
 ```
+## 「githubで改善を提案」を記事に埋め込む
+https://zenn.dev/zenn/articles/show-github-link
